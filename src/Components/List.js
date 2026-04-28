@@ -7,11 +7,7 @@ export default function List({
   deleteItem,
   setTravelItems,
 }) {
-  const actionArr = [
-    "ORDER BY DESCRIPTION",
-    "ORDER BY QUANTITY",
-    "ORDER BY PACKED",
-  ];
+  const actionArr = ["ORDER BY DESCRIPTION", "ORDER BY QUANTITY"];
   const [action, setAction] = useState("ORDER BY DESCRIPTION");
   return (
     <div className="list">
