@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/TravelTrack/static/css/main.10a2aefb.css",
-    "main.js": "/TravelTrack/static/js/main.beacdcad.js",
+    "main.js": "/TravelTrack/static/js/main.d4a85387.js",
     "index.html": "/TravelTrack/index.html",
     "main.10a2aefb.css.map": "/TravelTrack/static/css/main.10a2aefb.css.map",
-    "main.beacdcad.js.map": "/TravelTrack/static/js/main.beacdcad.js.map"
+    "main.d4a85387.js.map": "/TravelTrack/static/js/main.d4a85387.js.map"
   },
   "entrypoints": [
     "static/css/main.10a2aefb.css",
-    "static/js/main.beacdcad.js"
+    "static/js/main.d4a85387.js"
   ]
 }
