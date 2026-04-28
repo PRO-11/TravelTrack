@@ -29,7 +29,7 @@ export default function List({
               console.log(value);
               if (value == "ORDER BY DESCRIPTION")
                 return d.toSorted(
-                  (a, b) => a.description.length - b.description.length
+                  (a, b) => a.description.localeCompare(b.description)
                 );
               if (value == "ORDER BY QUANTITY")
                 return d.toSorted((a, b) => a.quantity - b.quantity);
